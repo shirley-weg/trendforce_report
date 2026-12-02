@@ -1,176 +1,176 @@
 {
-  "created_at": "2026-12-01T07:34:39.292388+08:00",
+  "created_at": "2026-12-02T16:10:16.033641+08:00",
   "records": [
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "SK Hynix、Samsung",
       "currency": null,
-      "daily_change_percent": -0.5519367510317711,
-      "previous_value": 60.333,
-      "primary_value": 60.0,
+      "daily_change_percent": -1.6666666666666667,
+      "previous_value": 60.0,
+      "primary_value": 59.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR5 16Gb (2Gx8) 4800/5600",
       "quote": {
-        "日低點": "44.50",
+        "日低點": "42.50",
         "日高點": "71.00",
-        "盤低點": "44.50",
-        "盤平均": "60.00",
-        "盤漲跌幅": "▼ -0.55 %",
+        "盤低點": "42.50",
+        "盤平均": "59.00",
+        "盤漲跌幅": "▼ -0.73 %",
         "盤高點": "71.00",
         "項目": "DDR5 16Gb (2Gx8) 4800/5600"
       },
       "section": "DRAM Spot Price",
       "section_kind": "spot",
-      "site_change_percent": -0.55,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "site_change_percent": -0.73,
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spread_key": "ddr5 16gb 2gx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung",
       "currency": null,
-      "daily_change_percent": -0.0807102502017825,
-      "previous_value": 30.975,
-      "primary_value": 30.95,
+      "daily_change_percent": -0.16155088852988922,
+      "previous_value": 30.95,
+      "primary_value": 30.9,
       "primary_value_label": "盤平均",
       "product_name": "DDR5 16Gb (2Gx8) eTT",
       "quote": {
-        "日低點": "30.60",
+        "日低點": "30.50",
         "日高點": "32.00",
-        "盤低點": "30.60",
-        "盤平均": "30.95",
-        "盤漲跌幅": "▼ -0.08 %",
+        "盤低點": "30.50",
+        "盤平均": "30.90",
+        "盤漲跌幅": "▼ -0.16 %",
         "盤高點": "32.00",
         "項目": "DDR5 16Gb (2Gx8) eTT"
       },
       "section": "DRAM Spot Price",
       "section_kind": "spot",
-      "site_change_percent": -0.08,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "site_change_percent": -0.16,
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spread_key": "ddr5 16gb 2gx8 ett"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung、SK Hynix、Micron",
       "currency": null,
-      "daily_change_percent": -0.6525285481239804,
-      "previous_value": 76.625,
-      "primary_value": 76.125,
+      "daily_change_percent": -1.477832512315271,
+      "previous_value": 76.125,
+      "primary_value": 75.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 16Gb (2Gx8) 3200",
       "quote": {
         "日低點": "42.00",
         "日高點": "105.00",
         "盤低點": "42.00",
-        "盤平均": "76.125",
-        "盤漲跌幅": "▼ -0.65 %",
+        "盤平均": "75.00",
+        "盤漲跌幅": "▼ -0.99 %",
         "盤高點": "105.00",
         "項目": "DDR4 16Gb (2Gx8) 3200"
       },
       "section": "DRAM Spot Price",
       "section_kind": "spot",
-      "site_change_percent": -0.65,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "site_change_percent": -0.99,
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spot_contract_spread": {
         "contract_section": "DRAM Contract Price (2H Oct)",
-        "label": "-22.12 (負價差)",
+        "label": "-21 (負價差)",
         "spot_section": "DRAM Spot Price",
-        "value": -22.125
+        "value": -21.0
       },
       "spread_key": "ddr4 16gb 2gx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "SK Hynix、Samsung、Spectek",
       "currency": null,
-      "daily_change_percent": -0.8196721311475381,
-      "previous_value": 12.2,
-      "primary_value": 12.1,
+      "daily_change_percent": -1.2396694214876063,
+      "previous_value": 12.1,
+      "primary_value": 11.95,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 16Gb (2Gx8) eTT",
       "quote": {
         "日低點": "10.50",
         "日高點": "12.50",
         "盤低點": "10.50",
-        "盤平均": "12.10",
-        "盤漲跌幅": "▼ -0.82 %",
+        "盤平均": "11.95",
+        "盤漲跌幅": "▼ -0.62 %",
         "盤高點": "12.50",
         "項目": "DDR4 16Gb (2Gx8) eTT"
       },
       "section": "DRAM Spot Price",
       "section_kind": "spot",
-      "site_change_percent": -0.82,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "site_change_percent": -0.62,
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spread_key": "ddr4 16gb 2gx8 ett"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung、SK Hynix、Micron",
       "currency": null,
-      "daily_change_percent": -0.66722854333473,
-      "previous_value": 42.714,
-      "primary_value": 42.429,
+      "daily_change_percent": -2.0222017959414647,
+      "previous_value": 42.429,
+      "primary_value": 41.571,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 8Gb (1Gx8) 3200",
       "quote": {
         "日低點": "24.00",
-        "日高點": "73.50",
+        "日高點": "73.00",
         "盤低點": "24.00",
-        "盤平均": "42.429",
-        "盤漲跌幅": "▼ -0.67 %",
-        "盤高點": "73.50",
+        "盤平均": "41.571",
+        "盤漲跌幅": "▼ -1.17 %",
+        "盤高點": "73.00",
         "項目": "DDR4 8Gb (1Gx8) 3200"
       },
       "section": "DRAM Spot Price",
       "section_kind": "spot",
-      "site_change_percent": -0.67,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "site_change_percent": -1.17,
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spot_contract_spread": {
         "contract_section": "DRAM Contract Price (2H Oct)",
-        "label": "-14.93 (負價差)",
+        "label": "-14.07 (負價差)",
         "spot_section": "DRAM Spot Price",
-        "value": -14.929000000000002
+        "value": -14.070999999999998
       },
       "spread_key": "ddr4 8gb 1gx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "SK Hynix、Spectek、Samsung、CXMT",
       "currency": null,
-      "daily_change_percent": -0.3766478342749449,
-      "previous_value": 5.31,
-      "primary_value": 5.29,
+      "daily_change_percent": -1.7013232514177665,
+      "previous_value": 5.29,
+      "primary_value": 5.2,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 8Gb (1Gx8) eTT",
       "quote": {
-        "日低點": "5.00",
-        "日高點": "5.50",
-        "盤低點": "5.00",
-        "盤平均": "5.29",
-        "盤漲跌幅": "▼ -0.38 %",
-        "盤高點": "5.50",
+        "日低點": "4.90",
+        "日高點": "5.45",
+        "盤低點": "4.90",
+        "盤平均": "5.20",
+        "盤漲跌幅": "▼ -1.14 %",
+        "盤高點": "5.45",
         "項目": "DDR4 8Gb (1Gx8) eTT"
       },
       "section": "DRAM Spot Price",
       "section_kind": "spot",
-      "site_change_percent": -0.38,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "site_change_percent": -1.14,
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spread_key": "ddr4 8gb 1gx8 ett"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "SK Hynix, Micron, Samsung, Nanya",
       "currency": null,
@@ -191,17 +191,17 @@
       "section": "DRAM Spot Price",
       "section_kind": "spot",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-30 18:10 (GMT+8)",
+      "source_update": "2026-12-02 14:40 (GMT+8)",
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spread_key": "ddr3 4gb 512mx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 165.0,
       "primary_value": 165.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR5 8GB SO-DIMM",
@@ -221,12 +221,12 @@
       "spread_key": "ddr5 8gb so dimm"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 310.0,
       "primary_value": 310.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 16GB SO-DIMM",
@@ -246,12 +246,12 @@
       "spread_key": "ddr4 16gb so dimm"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 170.0,
       "primary_value": 170.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 8GB SO-DIMM",
@@ -271,12 +271,12 @@
       "spread_key": "ddr4 8gb so dimm"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 54.0,
       "primary_value": 54.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 16Gb 2Gx8",
@@ -295,19 +295,19 @@
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spot_contract_spread": {
         "contract_section": "DRAM Contract Price (2H Oct)",
-        "label": "-22.12 (負價差)",
+        "label": "-21 (負價差)",
         "spot_section": "DRAM Spot Price",
-        "value": -22.125
+        "value": -21.0
       },
       "spread_key": "ddr4 16gb 2gx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 27.5,
       "primary_value": 27.5,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 8Gb 1Gx8",
@@ -326,19 +326,19 @@
       "source_url": "https://www.trendforce.com.tw/price/dram/dram_spot",
       "spot_contract_spread": {
         "contract_section": "DRAM Contract Price (2H Oct)",
-        "label": "-14.93 (負價差)",
+        "label": "-14.07 (負價差)",
         "spot_section": "DRAM Spot Price",
-        "value": -14.929000000000002
+        "value": -14.070999999999998
       },
       "spread_key": "ddr4 8gb 1gx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 16.0,
       "primary_value": 16.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 4Gb 256Mx16",
@@ -358,12 +358,12 @@
       "spread_key": "ddr4 4gb 256mx16"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 15.5,
       "primary_value": 15.5,
       "primary_value_label": "盤平均",
       "product_name": "DDR3 4Gb 256Mx16",
@@ -383,7 +383,7 @@
       "spread_key": "ddr3 4gb 256mx16"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung,Kingston",
       "currency": null,
@@ -409,12 +409,12 @@
       "spread_key": "ddr5 udimm 16gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung",
       "currency": null,
-      "daily_change_percent": -11.796246648793565,
-      "previous_value": 1865.0,
+      "daily_change_percent": 0.0,
+      "previous_value": 1645.0,
       "primary_value": 1645.0,
       "primary_value_label": "盤平均",
       "product_name": "DDR5 RDIMM 32GB 4800/5600",
@@ -435,12 +435,12 @@
       "spread_key": "ddr5 rdimm 32gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Crucial, Kingston, Klevv, Samsung",
       "currency": null,
-      "daily_change_percent": -0.1879215993536087,
-      "previous_value": 163.366,
+      "daily_change_percent": 0.0,
+      "previous_value": 163.059,
       "primary_value": 163.059,
       "primary_value_label": "盤平均",
       "product_name": "DDR4 UDIMM 16GB 3200",
@@ -461,7 +461,7 @@
       "spread_key": "ddr4 udimm 16gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung, SK Hynix , Micron",
       "currency": null,
@@ -487,12 +487,12 @@
       "spread_key": "gddr5 8gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "DRAM",
       "company_names": "Samsung, SK Hynix , Micron",
       "currency": null,
-      "daily_change_percent": 0.19141808900940446,
-      "previous_value": 12.538,
+      "daily_change_percent": 0.0,
+      "previous_value": 12.562,
       "primary_value": 12.562,
       "primary_value_label": "盤平均",
       "product_name": "GDDR6 8Gb",
@@ -513,12 +513,12 @@
       "spread_key": "gddr6 8gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Samsung,SK Hynix, Micron ,Kioxia",
       "currency": null,
-      "daily_change_percent": 0.3956043956043911,
-      "previous_value": 4.55,
+      "daily_change_percent": 0.0,
+      "previous_value": 4.568,
       "primary_value": 4.568,
       "primary_value_label": "盤平均",
       "product_name": "SLC 2Gb 256MBx8",
@@ -540,12 +540,12 @@
       "spread_key": "slc 2gb 256mbx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Samsung,SK Hynix, Micron ,Kioxia",
       "currency": null,
-      "daily_change_percent": -0.1504664459825427,
-      "previous_value": 3.323,
+      "daily_change_percent": 0.0,
+      "previous_value": 3.318,
       "primary_value": 3.318,
       "primary_value_label": "盤平均",
       "product_name": "SLC 1Gb 128MBx8",
@@ -567,12 +567,12 @@
       "spread_key": "slc 1gb 128mbx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Micron ,Kioxia",
       "currency": null,
-      "daily_change_percent": 0.3028399659024586,
-      "previous_value": 44.578,
+      "daily_change_percent": 0.0,
+      "previous_value": 44.713,
       "primary_value": 44.713,
       "primary_value_label": "盤平均",
       "product_name": "MLC 64Gb 8GBx8",
@@ -594,12 +594,12 @@
       "spread_key": "mlc 64gb 8gbx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Micron",
       "currency": null,
-      "daily_change_percent": 0.5629601116296844,
-      "previous_value": 20.783,
+      "daily_change_percent": 0.0,
+      "previous_value": 20.9,
       "primary_value": 20.9,
       "primary_value_label": "盤平均",
       "product_name": "MLC 32Gb 4GBx8",
@@ -621,12 +621,12 @@
       "spread_key": "mlc 32gb 4gbx8"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 30.608,
       "primary_value": 30.608,
       "primary_value_label": "均價",
       "product_name": "NAND 128Gb 16Gx8 MLC",
@@ -647,12 +647,12 @@
       "spread_key": "nand 128gb 16gx8 mlc"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 23.528,
       "primary_value": 23.528,
       "primary_value_label": "均價",
       "product_name": "NAND 64Gb 8Gx8 MLC",
@@ -673,12 +673,12 @@
       "spread_key": "nand 64gb 8gx8 mlc"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": null,
-      "previous_value": null,
+      "daily_change_percent": 0.0,
+      "previous_value": 18.208,
       "primary_value": 18.208,
       "primary_value_label": "均價",
       "product_name": "NAND 32Gb 4Gx8 MLC",
@@ -699,12 +699,12 @@
       "spread_key": "nand 32gb 4gx8 mlc"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Samsung, SK Hynix, Micron, Kioxia, Sandisk, YMTC",
       "currency": null,
-      "daily_change_percent": -3.1746031746031744,
-      "previous_value": 14.238,
+      "daily_change_percent": 0.0,
+      "previous_value": 13.786,
       "primary_value": 13.786,
       "primary_value_label": "盤平均",
       "product_name": "512Gb TLC",
@@ -726,7 +726,7 @@
       "spread_key": "512gb tlc"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Samsung, SK Hynix, Micron, Kioxia, Sandisk, YMTC",
       "currency": null,
@@ -753,7 +753,7 @@
       "spread_key": "256gb tlc"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": "Samsung, SK Hynix, Micron, Kioxia, Sandisk, YMTC",
       "currency": null,
@@ -780,12 +780,12 @@
       "spread_key": "128gb tlc"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": -6.122448979591851,
-      "previous_value": 2.45,
+      "daily_change_percent": 0.0,
+      "previous_value": 2.3,
       "primary_value": 2.3,
       "primary_value_label": "盤平均",
       "product_name": "MicroSD 16GB",
@@ -807,12 +807,12 @@
       "spread_key": "microsd 16gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": -4.411764705882351,
-      "previous_value": 3.4,
+      "daily_change_percent": 0.0,
+      "previous_value": 3.25,
       "primary_value": 3.25,
       "primary_value_label": "盤平均",
       "product_name": "MicroSD 32GB",
@@ -834,12 +834,12 @@
       "spread_key": "microsd 32gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": -5.940594059405938,
-      "previous_value": 5.05,
+      "daily_change_percent": 0.0,
+      "previous_value": 4.75,
       "primary_value": 4.75,
       "primary_value_label": "盤平均",
       "product_name": "MicroSD 64GB",
@@ -861,12 +861,12 @@
       "spread_key": "microsd 64gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
-      "daily_change_percent": -5.0,
-      "previous_value": 10.0,
+      "daily_change_percent": 0.0,
+      "previous_value": 9.5,
       "primary_value": 9.5,
       "primary_value_label": "盤平均",
       "product_name": "MicroSD 128GB",
@@ -888,7 +888,7 @@
       "spread_key": "microsd 128gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -911,7 +911,7 @@
       "spread_key": "1tb msata m 2 tlc pcie value grade"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -934,7 +934,7 @@
       "spread_key": "512gb msata m 2 tlc pcie value grade"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -957,7 +957,7 @@
       "spread_key": "256gb msata m 2 tlc pcie value grade"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -984,7 +984,7 @@
       "spread_key": "adata sata 6 0 gb s ultimate su650 gb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -1011,7 +1011,7 @@
       "spread_key": "kimtigo pcie 4 0 tp5000 1 tb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -1038,7 +1038,7 @@
       "spread_key": "samsung pcie 4 0 x4 pro 1 tb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -1065,7 +1065,7 @@
       "spread_key": "pny pcie 5 0 x4 cs2150 2 tb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "NAND Flash",
       "company_names": null,
       "currency": null,
@@ -1092,7 +1092,7 @@
       "spread_key": "silicon power pcie 4 0 x4 us75 1 tb"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
@@ -1122,7 +1122,7 @@
       "spread_key": "lcd tv 55 w uhd open cell lcd tv 55 w uhd open cell"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
@@ -1152,7 +1152,7 @@
       "spread_key": "monitor 27 w fhd ips led monitor 27 w fhd ips led"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
@@ -1182,7 +1182,7 @@
       "spread_key": "notebook 14 0 w hd flat led notebook 14 0 w hd flat led"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
@@ -1209,7 +1209,7 @@
       "spread_key": "smartphone 5w hd"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
@@ -1236,12 +1236,12 @@
       "spread_key": "smartphone 5 5w fhd"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
-      "daily_change_percent": 0.2604166666666704,
-      "previous_value": 76.8,
+      "daily_change_percent": 0.0,
+      "previous_value": 77.0,
       "primary_value": 77.0,
       "primary_value_label": "均價",
       "product_name": "LCD MNT / 18.5\"W LED",
@@ -1263,12 +1263,12 @@
       "spread_key": "lcd mnt 18 5 w led"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
-      "daily_change_percent": 0.39564787339268614,
-      "previous_value": 101.1,
+      "daily_change_percent": 0.0,
+      "previous_value": 101.5,
       "primary_value": 101.5,
       "primary_value_label": "均價",
       "product_name": "LCD MNT / 21.5\"W LED",
@@ -1290,12 +1290,12 @@
       "spread_key": "lcd mnt 21 5 w led"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
-      "daily_change_percent": 2.23960184856026,
-      "previous_value": 281.3,
+      "daily_change_percent": 0.0,
+      "previous_value": 287.6,
       "primary_value": 287.6,
       "primary_value_label": "均價",
       "product_name": "LCD MNT / 34\"W_WV LED",
@@ -1317,12 +1317,12 @@
       "spread_key": "lcd mnt 34 w wv led"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
-      "daily_change_percent": -3.858980466888992,
-      "previous_value": 419.8,
+      "daily_change_percent": 0.0,
+      "previous_value": 403.6,
       "primary_value": 403.6,
       "primary_value_label": "均價",
       "product_name": "LCD MNT / Curved 34\"W",
@@ -1344,12 +1344,12 @@
       "spread_key": "lcd mnt curved 34 w"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "TFT-LCD",
       "company_names": null,
       "currency": "USD",
-      "daily_change_percent": 0.38975501113586697,
-      "previous_value": 179.6,
+      "daily_change_percent": 0.0,
+      "previous_value": 180.3,
       "primary_value": 180.3,
       "primary_value_label": "均價",
       "product_name": "LCD TV / 32\"_LED",
@@ -1371,7 +1371,7 @@
       "spread_key": "lcd tv 32 led"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1385,17 +1385,17 @@
         "均價": "33.50",
         "漲跌幅": "— 0.00 %",
         "項目": "N型复投料 (RMB)",
-        "高點": "45.00"
+        "高點": "34.00"
       },
       "section": "多晶矽 (Per KG)",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "n型复投料"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1409,17 +1409,17 @@
         "均價": "32.50",
         "漲跌幅": "— 0.00 %",
         "項目": "N型致密料 (RMB)",
-        "高點": "43.00"
+        "高點": "33.00"
       },
       "section": "多晶矽 (Per KG)",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "n型致密料"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1433,17 +1433,17 @@
         "均價": "31.00",
         "漲跌幅": "— 0.00 %",
         "項目": "N型颗粒硅 (RMB)",
-        "高點": "41.00"
+        "高點": "32.00"
       },
       "section": "多晶矽 (Per KG)",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "n型颗粒硅"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "USD",
@@ -1462,180 +1462,180 @@
       "section": "多晶矽 (Per KG)",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "非中國區多晶矽"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
+      "daily_change_percent": -4.444444444444448,
       "previous_value": 0.9,
-      "primary_value": 0.9,
+      "primary_value": 0.86,
       "primary_value_label": "均價",
       "product_name": "N型183单晶硅片-183mm/130μm (RMB) (RMB)",
       "quote": {
-        "低點": "0.88",
-        "均價": "0.90",
-        "漲跌幅": "▼ -3.23 %",
+        "低點": "0.84",
+        "均價": "0.86",
+        "漲跌幅": "▼ -4.44 %",
         "項目": "N型183单晶硅片-183mm/130μm (RMB) (RMB)",
-        "高點": "0.90"
+        "高點": "0.88"
       },
       "section": "矽晶圓 (Per Pcs.)",
       "section_kind": "other",
-      "site_change_percent": -3.23,
-      "source_update": "2026-11-25",
+      "site_change_percent": -4.44,
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "n型183单晶硅片 183mm 130 m"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
+      "daily_change_percent": -2.77777777777778,
       "previous_value": 1.08,
-      "primary_value": 1.08,
+      "primary_value": 1.05,
       "primary_value_label": "均價",
       "product_name": "N型210单晶硅片-210mm/130μm (RMB)",
       "quote": {
-        "低點": "1.05",
-        "均價": "1.08",
-        "漲跌幅": "— 0.00 %",
+        "低點": "1.03",
+        "均價": "1.05",
+        "漲跌幅": "▼ -2.78 %",
         "項目": "N型210单晶硅片-210mm/130μm (RMB)",
-        "高點": "1.10"
+        "高點": "1.05"
       },
       "section": "矽晶圓 (Per Pcs.)",
       "section_kind": "other",
-      "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "site_change_percent": -2.78,
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "n型210单晶硅片 210mm 130 m"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
+      "daily_change_percent": -2.105263157894727,
       "previous_value": 0.95,
-      "primary_value": 0.95,
+      "primary_value": 0.93,
       "primary_value_label": "均價",
       "product_name": "N型210R单晶硅片-210*182mm/130μm (RMB)",
       "quote": {
         "低點": "0.93",
-        "均價": "0.95",
-        "漲跌幅": "▼ -3.06 %",
+        "均價": "0.93",
+        "漲跌幅": "▼ -2.11 %",
         "項目": "N型210R单晶硅片-210*182mm/130μm (RMB)",
-        "高點": "0.96"
+        "高點": "0.95"
       },
       "section": "矽晶圓 (Per Pcs.)",
       "section_kind": "other",
-      "site_change_percent": -3.06,
-      "source_update": "2026-11-25",
+      "site_change_percent": -2.11,
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "n型210r单晶硅片 182mm 130 m"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
+      "daily_change_percent": -1.7543859649122628,
       "previous_value": 0.285,
-      "primary_value": 0.285,
+      "primary_value": 0.28,
       "primary_value_label": "均價",
       "product_name": "M10L 单晶TOPCon电池片 (RMB)",
       "quote": {
-        "低點": "0.28",
-        "均價": "0.285",
-        "漲跌幅": "▼ -1.72 %",
+        "低點": "0.26",
+        "均價": "0.28",
+        "漲跌幅": "▼ -1.75 %",
         "項目": "M10L 单晶TOPCon电池片 (RMB)",
-        "高點": "0.29"
+        "高點": "0.28"
       },
       "section": "電池片 (Per Watt)",
       "section_kind": "other",
-      "site_change_percent": -1.72,
-      "source_update": "2026-11-25",
+      "site_change_percent": -1.75,
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "m10l 单晶topcon电池片"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
+      "daily_change_percent": -4.8387096774193585,
       "previous_value": 0.31,
-      "primary_value": 0.31,
+      "primary_value": 0.295,
       "primary_value_label": "均價",
       "product_name": "G12 单晶TOPCon电池片 (RMB)",
       "quote": {
-        "低點": "0.31",
-        "均價": "0.31",
-        "漲跌幅": "▼ -1.59 %",
+        "低點": "0.28",
+        "均價": "0.295",
+        "漲跌幅": "▼ -4.84 %",
         "項目": "G12 单晶TOPCon电池片 (RMB)",
-        "高點": "0.315"
+        "高點": "0.30"
       },
       "section": "電池片 (Per Watt)",
       "section_kind": "other",
-      "site_change_percent": -1.59,
-      "source_update": "2026-11-25",
+      "site_change_percent": -4.84,
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "g12 单晶topcon电池片"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
+      "daily_change_percent": -3.4482758620689493,
       "previous_value": 0.29,
-      "primary_value": 0.29,
+      "primary_value": 0.28,
       "primary_value_label": "均價",
       "product_name": "G12R 单晶TOPCon电池片 (RMB)",
       "quote": {
-        "低點": "0.285",
-        "均價": "0.29",
-        "漲跌幅": "▼ -4.92 %",
+        "低點": "0.27",
+        "均價": "0.28",
+        "漲跌幅": "▼ -3.45 %",
         "項目": "G12R 单晶TOPCon电池片 (RMB)",
-        "高點": "0.295"
+        "高點": "0.28"
       },
       "section": "電池片 (Per Watt)",
       "section_kind": "other",
-      "site_change_percent": -4.92,
-      "source_update": "2026-11-25",
+      "site_change_percent": -3.45,
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "g12r 单晶topcon电池片"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
-      "daily_change_percent": 0.0,
-      "previous_value": 0.7,
+      "daily_change_percent": null,
+      "previous_value": null,
       "primary_value": 0.7,
       "primary_value_label": "均價",
-      "product_name": "182mm TOPCon 组件 (RMB)",
+      "product_name": "183-210mm TOPCon 组件 (RMB)",
       "quote": {
         "低點": "0.70",
         "均價": "0.70",
         "漲跌幅": "— 0.00 %",
-        "項目": "182mm TOPCon 组件 (RMB)",
+        "項目": "183-210mm TOPCon 组件 (RMB)",
         "高點": "0.75"
       },
       "section": "模組 (Per Watt)",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
-      "spread_key": "182mm topcon 组件"
+      "spread_key": "210mm topcon 组件"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1654,12 +1654,12 @@
       "section": "模組 (Per Watt)",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "210mm hjt 组件"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1678,12 +1678,12 @@
       "section": "光伏玻璃",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "2 0 mm 双层镀膜"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1702,12 +1702,12 @@
       "section": "光伏玻璃",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "3 2 mm 双层镀膜"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "PV",
       "company_names": null,
       "currency": "RMB",
@@ -1726,12 +1726,12 @@
       "section": "光伏玻璃",
       "section_kind": "other",
       "site_change_percent": 0.0,
-      "source_update": "2026-11-25",
+      "source_update": "2026-12-02",
       "source_url": "https://www.trendforce.com.tw/price/pv/polysilicon",
       "spread_key": "2 0 背板玻璃"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1753,7 +1753,7 @@
       "spread_key": "電池芯 方形三元電池芯 動力型 元 wh"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1775,7 +1775,7 @@
       "spread_key": "電池芯 方形鐵鋰電池芯 動力型 元 wh"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1797,7 +1797,7 @@
       "spread_key": "電池芯 軟包三元電池芯 動力型 元 wh"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1819,7 +1819,7 @@
       "spread_key": "電池芯 方形鐵鋰電池芯 儲能型 元 wh"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1841,7 +1841,7 @@
       "spread_key": "電池芯 鈷酸鋰電池芯 消費型 元 ah"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1863,7 +1863,7 @@
       "spread_key": "電池包 方形三元 元 wh"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1885,7 +1885,7 @@
       "spread_key": "電池包 方形磷酸鐵鋰 元 wh"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1907,7 +1907,7 @@
       "spread_key": "前驅體 磷酸鐵 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1929,7 +1929,7 @@
       "spread_key": "前驅體 ncm523 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1951,7 +1951,7 @@
       "spread_key": "前驅體 ncm622 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1973,7 +1973,7 @@
       "spread_key": "前驅體 ncm811 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -1995,7 +1995,7 @@
       "spread_key": "正極材料 ncm523 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2017,7 +2017,7 @@
       "spread_key": "正極材料 ncm622 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2039,7 +2039,7 @@
       "spread_key": "正極材料 ncm811 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2061,7 +2061,7 @@
       "spread_key": "正極材料 lfp 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2083,7 +2083,7 @@
       "spread_key": "正極材料 lco 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2105,7 +2105,7 @@
       "spread_key": "正極材料 lmo 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2127,7 +2127,7 @@
       "spread_key": "石墨化加工費 低階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2149,7 +2149,7 @@
       "spread_key": "石墨化加工費 高階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2171,7 +2171,7 @@
       "spread_key": "天然石墨 低階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2193,7 +2193,7 @@
       "spread_key": "天然石墨 中階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2215,7 +2215,7 @@
       "spread_key": "天然石墨 高階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2237,7 +2237,7 @@
       "spread_key": "人造石墨 低階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2259,7 +2259,7 @@
       "spread_key": "人造石墨 中階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2281,7 +2281,7 @@
       "spread_key": "人造石墨 高階 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2303,7 +2303,7 @@
       "spread_key": "乾式隔離膜 16 m 元 平米"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2325,7 +2325,7 @@
       "spread_key": "濕式隔離膜 7 m 元 平米"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2347,7 +2347,7 @@
       "spread_key": "濕式隔離膜 9 m 元 平米"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2369,7 +2369,7 @@
       "spread_key": "塗覆隔離膜 7 m 2 m陶瓷塗覆隔離膜 元 平米"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2391,7 +2391,7 @@
       "spread_key": "塗覆隔離膜 9 m 3 m陶瓷塗覆隔離膜 元 平米"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2413,7 +2413,7 @@
       "spread_key": "電解質鋰鹽 六氟磷酸鋰 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2435,7 +2435,7 @@
       "spread_key": "電解液 三元電池用 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2457,7 +2457,7 @@
       "spread_key": "電解液 磷酸鐵鋰電池用 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2479,7 +2479,7 @@
       "spread_key": "電解液 鈷酸鋰 4 35v 電池用 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "USD",
@@ -2501,7 +2501,7 @@
       "spread_key": "鋰輝石精礦 6 cif 美元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2523,7 +2523,7 @@
       "spread_key": "電池級碳酸鋰 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2545,7 +2545,7 @@
       "spread_key": "電池級氫氧化鋰 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2567,7 +2567,7 @@
       "spread_key": "電解鈷 co含量 99 8 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2589,7 +2589,7 @@
       "spread_key": "四氧化三鈷 co含量 72 8 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2611,7 +2611,7 @@
       "spread_key": "電池級硫酸鈷 co含量 20 5 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2633,7 +2633,7 @@
       "spread_key": "電解鎳 ni 99 9 min 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2655,7 +2655,7 @@
       "spread_key": "電池級硫酸鎳 ni 22 min 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
@@ -2677,7 +2677,7 @@
       "spread_key": "銅箔 6 m電池級銅箔加工費 萬元 噸"
     },
     {
-      "captured_at": "2026-12-01T07:34:39.292388+08:00",
+      "captured_at": "2026-12-02T16:10:16.033641+08:00",
       "category": "Li-Ion Battery",
       "company_names": null,
       "currency": "RMB",
