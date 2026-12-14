@@ -1,6 +1,6 @@
-# TrendForce 每日報價報告 - 2026-12-13
+# TrendForce 每日報價報告 - 2026-12-14
 
-抓取時間：2026-12-13 10:11:07 CST
+抓取時間：2026-12-14 10:06:21 CST
 
 > PDF/HTML 報告採用台灣市場慣例：漲幅以紅色標示，跌幅以綠色標示。
 > 昨日比較以 repository 中前一次保存的主要報價欄位計算。若前一份資料沒有相同品項，則顯示 N/A。
@@ -138,9 +138,9 @@ Last Update: 2026-11-30 14:40 (GMT+8)
 ### PC-Client OEM SSD Contract Price (4Q'26)
 Last Update: 2026-10-29 10:00 (GMT+8)
 
-- 1TB-mSATA/M.2 TLC PCIe-Value Grade | 高點: 385.00; 低點: 270.00; 均價: 335.13 | 來源漲跌幅: N/A | 昨日比較: N/A
-- 512GB-mSATA/M.2 TLC PCIe-Value Grade | 高點: 225.00; 低點: 170.00; 均價: 206.88 | 來源漲跌幅: N/A | 昨日比較: N/A
-- 256GB-mSATA/M.2 TLC PCIe-Value Grade | 高點: 185.00; 低點: 130.00; 均價: 156.50 | 來源漲跌幅: N/A | 昨日比較: N/A
+- 1TB-mSATA/M.2 TLC PCIe-Value Grade | 高點: 385.00; 低點: 270.00; 均價: 335.13 | 來源漲跌幅: N/A | 昨日比較: — 0.00%
+- 512GB-mSATA/M.2 TLC PCIe-Value Grade | 高點: 225.00; 低點: 170.00; 均價: 206.88 | 來源漲跌幅: N/A | 昨日比較: — 0.00%
+- 256GB-mSATA/M.2 TLC PCIe-Value Grade | 高點: 185.00; 低點: 130.00; 均價: 156.50 | 來源漲跌幅: N/A | 昨日比較: — 0.00%
 ### SSD Street Price
 Last Update: 2026-12-11 10:30 (GMT+8)
 
